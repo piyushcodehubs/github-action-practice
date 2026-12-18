@@ -1,1 +1,26 @@
+name: ci-cd
 
+on:
+  push:
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: copy
+        run: echo "clone code"
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: build
+        run: echo "build"
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: test
+        run: echo "test"
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: deploy
+        run: echo "deploy"
